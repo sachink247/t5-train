@@ -1,0 +1,6 @@
+natural_language,sql_query
+"Fetch the names of all employees.","SELECT name FROM employees;"
+"Retrieve the email IDs and mobile numbers of employees.","SELECT email_id, mob FROM employees;"
+"Get the names and dates of birth of employees born before 1985.","SELECT name, dob FROM employees WHERE dob < '1985-01-01';"
+"List all employees with their IDs and email IDs.","SELECT id, email_id FROM employees;"
+"Fetch the mobile numbers of employees with a specific ID.","SELECT mob FROM employees WHERE id = ?;"
